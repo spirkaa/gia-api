@@ -39,7 +39,7 @@ dependencies = [
   "opentelemetry-instrumentation-psycopg==0.67b1",
   "opentelemetry-instrumentation-redis==0.67b1",
   "opentelemetry-sdk==1.46.1",
-  "psycopg[binary]==3.3.9",
+  "psycopg[binary]==3.3.10",
   "redis==8.2.0",
   "requests==2.34.2",
   "stamina==26.2.0",
