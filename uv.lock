@@ -386,13 +386,16 @@ wheels = [
 
 [[package]]
 name = "dj-rest-auth"
-version = "7.2.0"
+version = "7.3.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "django" },
     { name = "djangorestframework" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/14/fd/c8a185a98f6860b802dc5e663c652efc01cd68f4e046c65f8cb9328c0077/dj_rest_auth-7.2.0.tar.gz", hash = "sha256:f77af37da5cf6ee28f03f283a378a2f5761860e72d1d6f2fa3d50e6286000482", size = 490126, upload-time = "2026-03-15T04:05:39.272Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/3e/ae/f8d313b60d9bb37761beecb82976dc5afe7abad6367ff7d8e162c782dd59/dj_rest_auth-7.3.2.tar.gz", hash = "sha256:8891a6dce6bf9dd5192d3d0db12535715fe7e84bd29e663883f8628a38b3a898", size = 85429, upload-time = "2026-12-27T01:47:16.905Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/ed/a5/54f0bf1780461a137e792eadb4f19b5cab2bae841d74e16063c38b947723/dj_rest_auth-7.3.2-py3-none-any.whl", hash = "sha256:712f7eb6d61297e83c61f05986c09ec67aae1982bce3a26c80bb195f6d7cabbc", size = 138271, upload-time = "2026-12-27T01:47:15.774Z" },
+]
 
 [[package]]
 name = "django"
@@ -794,7 +797,7 @@ test = [
 requires-dist = [
     { name = "beautifulsoup4", specifier = "==4.15.0" },
     { name = "crispy-bootstrap3", specifier = "==2024.1" },
-    { name = "dj-rest-auth", specifier = "==7.2.0" },
+    { name = "dj-rest-auth", specifier = "==7.3.2" },
     { name = "django", specifier = "==5.2.20" },
     { name = "django-allauth", specifier = "==65.23.1" },
     { name = "django-bootstrap3", specifier = "==26.3" },
